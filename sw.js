@@ -2,7 +2,7 @@
    - The page: newest version from the net; the stored one if the net is missing or slow.
    - Everything else (icons, text recognition): stored copy first.
    The entries are not kept here but by Firebase in the browser's storage. */
-const APP = "shop-duo-app-1", PAGE = "./index.html";
+const APP = "shop-duo-app-2", PAGE = "./index.html";
 const FIREBASE = "./firebase-16ff7ee9.js", FILES = [PAGE, FIREBASE, "./manifest.json", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (event) => {

@@ -6,6 +6,7 @@ English and Thai, amounts in Thai baht.
 - Changes appear on the other phone within seconds. Without internet, entries are stored on the phone and sent later.
 - Every entry shows who made it.
 - Reads receipts (Thai and English) with the camera. The recognition runs on the device; photos are not uploaded.
+- Optional exact scan for long or faint receipts: the marked part of the photo is sent to Google Gemini.
 - CSV export and import, same format as the Shop Ledger app.
 
 The app needs an account. Accounts are only given out by the owner; there is no registration.
